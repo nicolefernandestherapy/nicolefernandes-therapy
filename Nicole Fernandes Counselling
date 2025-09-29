@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicole Fernandes | Counselling Psychologist</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; color: #333; }
+    header { background-color: #6a9c89; color: white; padding: 40px 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 2.5em; }
+    header p { margin: 5px 0 0; font-size: 1.2em; }
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    h2 { color: #6a9c89; margin-bottom: 15px; }
+    ul { line-height: 1.8; }
+    .btn { display: inline-block; background-color: #5a9c89; color: #fff; padding: 12px 24px; border-radius: 8px; text-decoration: none; margin-top: 10px; }
+    .btn:hover { background-color: #477c6d; }
+    .blog-posts { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .blog-posts .card { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .blog-posts .card h3 { margin-top: 0; }
+    footer { background-color: #333; color: white; text-align: center; padding: 20px; }
+    footer a { color: #fff; text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nicole Fernandes</h1>
+    <p>Counselling Psychologist | Based in New Delhi</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Nicole Fernandes is a Counselling Psychologist dedicated to fostering mental well-being and personal growth through a compassionate and collaborative approach. She creates a supportive, non-judgmental environment where clients feel truly heard and understood, extending her practice to managing complex emotional landscapes, including workplace challenges, loss of motivation, relationship concerns, marital discord, goal setting, depression, low self-esteem, body image concerns, interpersonal problems, family conflicts, and life transitions like divorce and career changes, with a focus on resilience, self-esteem, and personal development.</p>
+    <p>Leveraging a diverse range of evidence-based therapeutic modalities—including Cognitive-Behavioral Therapy (CBT), mindfulness-based approaches, solution-focused strategies, Acceptance and Commitment Therapy (ACT), Dialectical Behaviour Therapy (DBT), and Emotionally Focused Therapy (EFT)—she tailors her work to meet the unique needs of each client. Her commitment to diversity and inclusion ensures her practice is affirming and supportive of all individuals, including those navigating gender identity and cultural issues. Her ultimate goal is to empower clients to achieve meaningful and lasting change by fostering insight, resilience, and well-being.</p>
+  </section>
+
+  <section id="services">
+    <h2>Therapy Services</h2>
+    <ul>
+      <li>Individual Therapy (Adults & Adolescents)</li>
+      <li>Relationship Counselling</li>
+      <li>Student & Academic Counselling</li>
+      <li>Online Therapy Sessions</li>
+    </ul>
+  </section>
+
+  <section id="approach">
+    <h2>My Approach</h2>
+    <ul>
+      <li>Psychodynamic Principles</li>
+      <li>Cognitive Behaviour Therapy (CBT)</li>
+      <li>Dialectical Behaviour Therapy (DBT)</li>
+      <li>Acceptance & Commitment Therapy (ACT)</li>
+      <li>Rational Emotive Behaviour Therapy (REBT)</li>
+    </ul>
+  </section>
+
+  <section id="blog">
+    <h2>Blog</h2>
+    <div class="blog-posts">
+      <div class="card">
+        <h3>5 Ways to Manage Anxiety in Daily Life</h3>
+        <p>Explore practical strategies to reduce stress and anxiety with simple daily habits.</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+      <div class="card">
+        <h3>Building Self-Esteem: Steps for Lasting Change</h3>
+        <p>Learn how to develop confidence and resilience through evidence-based practices.</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+      <div class="card">
+        <h3>How CBT Can Help Overcome Negative Thoughts</h3>
+        <p>An overview of Cognitive Behavioral Therapy and how it helps in managing intrusive thoughts.</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:nicoleferncounselling@gmail.com">nicoleferncounselling@gmail.com</a></p>
+    <a href="mailto:nicoleferncounselling@gmail.com" class="btn">Book a Session</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Nicole Fernandes | Counselling Psychologist</p>
+    <a href="#about">About</a> | <a href="#services">Services</a> | <a href="#blog">Blog</a> | <a href="#contact">Contact</a>
+  </footer>
+</body>
+</html>
